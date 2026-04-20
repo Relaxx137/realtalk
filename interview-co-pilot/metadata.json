@@ -1,0 +1,6 @@
+{
+  "name": "Interview Co-Pilot",
+  "description": "A live speech-to-text agent that listens to your interview and uses AI to generate real-time suggested answers to the interviewer's questions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
